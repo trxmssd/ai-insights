@@ -173,6 +173,7 @@ if ins_files:
 # 高层谈资：deck/ 下的 PPTX 与网页版（标签手工维护，未登记的按文件名兜底）
 deck_dir = os.path.join(BASE,'deck')
 DECK_LABELS = {
+    'AI高层谈资-AI按条款做生意-2026-11.pptx': 'AI 开始按条款做生意（补做）',
     'AI高层谈资-AI按用量算账-2026-12.pptx': 'AI 开始按用量算账',
     'AI高层谈资-AI基建挤水分-2026-10.pptx': 'AI 基建开始挤水分',
     'AI高层谈资-AI进入记账期-2026-09.pptx': 'AI 进入记账期',
